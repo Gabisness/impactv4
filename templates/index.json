@@ -1,0 +1,1269 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_overlay_pfMxMw": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "heading_NPBJxM": {
+          "type": "heading",
+          "settings": {
+            "text": "Ingrown hairs, irritation and redness? Say goodbye to them for good!",
+            "heading_tag": "h2"
+          }
+        },
+        "richtext_cJ7EbR": {
+          "type": "richtext",
+          "settings": {
+            "content": "<p>The only shaver that makes you look forward to shaving.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_NPBJxM",
+        "richtext_cJ7EbR"
+      ],
+      "name": "Image with text overlay",
+      "settings": {
+        "full_width": true,
+        "allow_transparent_header": false,
+        "enable_parallax": false,
+        "image_size": "auto",
+        "image": "shopify://shop_images/incroyable.png",
+        "mobile_text_position": "place-self-center text-center",
+        "desktop_text_position": "sm:place-self-center sm:text-center",
+        "text_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 25
+      }
+    },
+    "logo_list_TBFJtJ": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_9Bx7hd": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/Comopolitan_Magazine_Logo_dfd419f5-2c5c-4bf1-9482-f98af4b502b5.svg",
+            "logo_width": 120,
+            "link": ""
+          }
+        },
+        "logo_DYiWCr": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/1200px-VOGUE_revista_-_logo.webp",
+            "logo_width": 120,
+            "link": ""
+          }
+        },
+        "logo_QiLLWf": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/logo.svg",
+            "logo_width": 120,
+            "link": ""
+          }
+        },
+        "logo_nztcNA": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/ELLE_Magazine_Logo.svg",
+            "logo_width": 120,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "logo_9Bx7hd",
+        "logo_DYiWCr",
+        "logo_QiLLWf",
+        "logo_nztcNA"
+      ],
+      "name": "Logo list",
+      "settings": {
+        "full_width": true,
+        "stack_mobile": true,
+        "title": "",
+        "content": "<h3><strong>As featured in</strong></h3>",
+        "text_alignment": "center",
+        "items_per_row": 4,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "logo_item_background": "",
+        "logo_item_border": ""
+      }
+    },
+    "custom_liquid_Jfe7bc": {
+      "type": "custom-liquid",
+      "name": "Custom Liquid",
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": true,
+        "remove_horizontal_spacing": false,
+        "liquid": "<div class=\"custom-features-section\" style=\"background-color:#FFFFFF; text-align: center; padding-bottom: 8px;\">\n  \n  <!-- Titre -->\n  <h3 style=\"font-size: 22px; font-weight: 700;\">\n    Key Benefits:\n  </h3>\n\n</div>",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
+    "image_with_text_overlay_edirNi": {
+      "type": "image-with-text-overlay",
+      "name": "Image with text overlay",
+      "settings": {
+        "full_width": true,
+        "allow_transparent_header": false,
+        "enable_parallax": false,
+        "image_size": "auto",
+        "image": "shopify://shop_images/nvxavantages.png",
+        "mobile_text_position": "place-self-center text-center",
+        "desktop_text_position": "sm:place-self-center sm:text-center",
+        "text_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "custom_liquid_jpreN9": {
+      "type": "custom-liquid",
+      "name": "Custom Liquid",
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "liquid": "<div class=\"trustpilot-clean\">\n  <h2>They’ve agreed to share their experiences with you</h2>\n  <div class=\"trustpilot-line\">\n    <span class=\"rating-text\">Excellent</span>\n    <strong class=\"rating-score\">4.6 / 5</strong>\n    <img src=\"https://cdn.shopify.com/s/files/1/0891/4871/9429/files/stars-4.5-trust-pilot.svg?v=1747080316\" alt=\"5 étoiles\" class=\"stars-img\">\n  </div>\n  <div class=\"trustpilot-bottom\">\n    <span>Based on over <strong>+1,800</strong> reviews</span>\n    <img src=\"https://cdn.shopify.com/s/files/1/0891/4871/9429/files/trustpilot-svg_klyne.webp?v=1743809609\" alt=\"Trustpilot\" class=\"tp-logo\" loading=\"lazy\">\n  </div>\n</div>\n\n<style>\n.trustpilot-clean {\n  text-align: center;\n  color: #000;\n  margin-bottom: 0 !important;\n  padding-bottom: 0 !important;\n}\n\n.trustpilot-clean h2 {\n  font-size: 22px;\n  font-weight: 700;\n  margin-bottom: 0.8rem;\n  line-height: 1.5;\n}\n\n.trustpilot-line {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  gap: 8px;\n  font-size: 1rem;\n  margin-bottom: 0.5rem;\n}\n\n.rating-text,\n.rating-score {\n  font-size: 1rem;\n  line-height: 1;\n  display: inline-block;\n  vertical-align: middle;\n  margin-top: 2px;\n}\n\n.rating-score {\n  font-weight: bold;\n}\n\n.stars-img {\n  width: 120px;\n  margin-right: 10px;\n  vertical-align: middle;\n}\n\n.trustpilot-bottom {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  gap: 8px;\n  font-size: 0.95rem;\n}\n\n.tp-logo {\n  height: 24px;\n  margin-top: -2px;\n}\n\n.trustpilot-badge-below {\n  margin-top: 12px;\n  text-align: center;\n  background-color: #fef9f5;\n  padding: 1.2rem 1rem;\n}\n\n.trustpilot-badge-below img {\n  max-width: 100%;\n  height: auto;\n}\n</style>",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
+    "multi_column_3HbHNC": {
+      "type": "multi-column",
+      "blocks": {
+        "item_aQgAcr": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/laurav2.png",
+            "column_size": "3",
+            "title": "Laura D.",
+            "heading_tag": "h4",
+            "content": "<p>“For anyone wondering, it doesn’t hurt! After just one shave, my skin feels smoother than ever. No redness, no ingrown hairs, and lasting softness. I couldn’t be happier.\"</p>",
+            "link_url": "",
+            "link_text": "",
+            "link_style": "link"
+          }
+        },
+        "item_bFXq9p": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Jade.png",
+            "column_size": "3",
+            "title": "Jade A.",
+            "heading_tag": "h4",
+            "content": "<p>“I’ve lived with keratosis pilaris for years, and my legs were always left red after shaving. With Lunia, I noticed a difference from the very first use. My skin is finally smooth and soft, with no irritation. It’s the first time a device has truly worked for me.”</p>",
+            "link_url": "",
+            "link_text": "",
+            "link_style": "link"
+          }
+        },
+        "item_EbUPNr": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Clara.png",
+            "column_size": "3",
+            "title": "Clara T.",
+            "heading_tag": "h4",
+            "content": "<p>“What I love is that one pass and it’s done. I used to have to go over it several times with a disposable razor, and my skin would end up horribly red. Now it’s quick and my skin stays clear.”</p>",
+            "link_url": "",
+            "link_text": "",
+            "link_style": "link"
+          }
+        },
+        "item_HVkqea": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Mary.png",
+            "column_size": "3",
+            "title": "Mary C.",
+            "heading_tag": "h4",
+            "content": "<p>“I used to suffer irritation and it would itch like mad after every shave. With Lunia, it hardly ever happens now—what a find.”</p>",
+            "link_url": "",
+            "link_text": "",
+            "link_style": "link"
+          }
+        },
+        "item_HpBWQ7": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/olivia.png",
+            "column_size": "3",
+            "title": "Olivia A.",
+            "heading_tag": "h4",
+            "content": "<p>“I never used to show this part of my body—it was covered in little bumps and ingrown hairs. It’s the first time I’ve had such a clean result with no burning or tingling. I’ve got my confidence back, and just for that, thank you.”</p>",
+            "link_url": "",
+            "link_text": "",
+            "link_style": "link"
+          }
+        },
+        "item_MJaUAQ": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Group_193.png",
+            "column_size": "3",
+            "title": "Celia C.",
+            "heading_tag": "h4",
+            "content": "<p>\"I’ve always had really sensitive skin in that area, plagued by ingrown hairs and nicks… but this is gentle, leaves my skin smooth, and causes absolutely no reaction.\"</p>",
+            "link_url": "",
+            "link_text": "",
+            "link_style": "link"
+          }
+        },
+        "item_y8EUAR": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Group_206.png",
+            "column_size": "3",
+            "title": "Sabrina B.",
+            "heading_tag": "h4",
+            "content": "<p>“I just wanted a shaver that worked, but this one blew me away! I hardly ever buy online, and yet I’m genuinely stunned. Instant smoothness, and my skin stays flawless for days. It’s absolutely nailed it!”</p>",
+            "link_url": "",
+            "link_text": "",
+            "link_style": "link"
+          }
+        },
+        "item_AbdMYH": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Group_197.png",
+            "column_size": "3",
+            "title": "Carole Q.",
+            "heading_tag": "h4",
+            "content": "<p>“I thought laser was my only option, but thanks to this 2-in-1 razor, my skin is finally even and radiant – and the shave is completely pain-free!”</p>",
+            "link_url": "",
+            "link_text": "",
+            "link_style": "link"
+          }
+        },
+        "item_cQkTGU": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Group_205.png",
+            "column_size": "3",
+            "title": "Julie M.",
+            "heading_tag": "h4",
+            "content": "<p>“Honestly, waxing was a nightmare… I’d come out feeling like I was on fire every time. With this razor from Lunia, it’s the exact opposite: quick, comfortable and effective. And the results last far longer than I expected, especially when I use their exfoliating glove beforehand. Highly recommend!”</p>",
+            "link_url": "",
+            "link_text": "",
+            "link_style": "link"
+          }
+        },
+        "item_fh7K44": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Group_207.png",
+            "column_size": "3",
+            "title": "Sylvie A.",
+            "heading_tag": "h4",
+            "content": "<p>“No need to go over it a dozen times—one back-and-forth and you’re done. I only wish I’d discovered this sooner!”</p>",
+            "link_url": "",
+            "link_text": "",
+            "link_style": "link"
+          }
+        }
+      },
+      "block_order": [
+        "item_aQgAcr",
+        "item_bFXq9p",
+        "item_EbUPNr",
+        "item_HVkqea",
+        "item_HpBWQ7",
+        "item_MJaUAQ",
+        "item_y8EUAR",
+        "item_AbdMYH",
+        "item_cQkTGU",
+        "item_fh7K44"
+      ],
+      "name": "Multi-column",
+      "settings": {
+        "full_width": true,
+        "stack_on_mobile": false,
+        "gap": "medium",
+        "text_alignment": "center",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
+    "featured_product_Lj6Uca": {
+      "type": "featured-product",
+      "blocks": {
+        "liquid_aK9Uim": {
+          "type": "liquid",
+          "settings": {
+            "liquid": "{% comment %} Ajoute ce bloc dans ton template Liquid là où tu veux afficher le texte {% endcomment %}\n<style>\n  .lunia-offre--flush {\n    margin-bottom: -16px !important;\n    padding: 0 !important;\n    font-size: 24px !important;\n    line-height: 1.3 !important;\n    font-weight: bold !important;\n  }\n</style>\n\n<p class=\"lunia-offre--flush\">\n  Lunia® Shaver + Free Exfoliating Glove\n</p>"
+          }
+        },
+        "liquid_JTAzxz": {
+          "type": "liquid",
+          "settings": {
+            "liquid": "<div class=\"product-info__block-item\" data-block-id=\"liquid_VAzjmW\" data-block-type=\"liquid\">\n  <div class=\"product-info__liquid\">\n    <div class=\"rating-section\" style=\"margin: -6px 0; cursor: pointer;\" onclick=\"document.getElementById('shopify-section-template--24628408713541__testi_bas_page_jiN7eh').scrollIntoView({ behavior: 'smooth' });\">\n      <div class=\"stars\" style=\"align-items: center;\">\n        <!-- Star Icons -->\n        <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n          <rect x=\"0\" y=\"0\" width=\"24\" height=\"24\" fill=\"#00B67A\"></rect>\n          <path d=\"M12 2l2.4 7.4H22l-6 4.3 2.4 7.4L12 16.8l-6 4.3 2.4-7.4-6-4.3h7.6L12 2z\" fill=\"#fff\"></path>\n        </svg>\n        <!-- Repeat 4 full stars and 1 half/empty as needed -->\n        <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n          <rect x=\"0\" y=\"0\" width=\"24\" height=\"24\" fill=\"#00B67A\"></rect>\n          <path d=\"M12 2l2.4 7.4H22l-6 4.3 2.4 7.4L12 16.8l-6 4.3 2.4-7.4-6-4.3h7.6L12 2z\" fill=\"#fff\"></path>\n        </svg>\n        <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n          <rect x=\"0\" y=\"0\" width=\"24\" height=\"24\" fill=\"#00B67A\"></rect>\n          <path d=\"M12 2l2.4 7.4H22l-6 4.3 2.4 7.4L12 16.8l-6 4.3 2.4-7.4-6-4.3h7.6L12 2z\" fill=\"#fff\"></path>\n        </svg>\n        <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n          <rect x=\"0\" y=\"0\" width=\"24\" height=\"24\" fill=\"#00B67A\"></rect>\n          <path d=\"M12 2l2.4 7.4H22l-6 4.3 2.4 7.4L12 16.8l-6 4.3 2.4-7.4-6-4.3h7.6L12 2z\" fill=\"#fff\"></path>\n        </svg>\n        <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\">\n          <rect x=\"0\" y=\"0\" width=\"12\" height=\"24\" fill=\"#00B67A\"></rect>\n          <rect x=\"12\" y=\"0\" width=\"12\" height=\"24\" fill=\"#D3D3D3\"></rect>\n          <path d=\"M12 2l2.4 7.4H22l-6 4.3 2.4 7.4L12 16.8l-6 4.3 2.4-7.4-6-4.3h7.6L12 2z\" fill=\"#fff\"></path>\n        </svg>\n      </div>\n      <span class=\"rating-text\" style=\"align-self: center;\">Excellent <strong>4.6 | Reviews</strong></span>\n    </div>\n  </div>\n</div>\n\n<style>\n.rating-section {\n  display: flex;\n  align-items: center;\n  gap: 4px;\n  padding: 10px 0;\n  font-family: 'Arial', sans-serif;\n  color: #333;\n  margin: 0;\n  cursor: pointer;\n}\n\n.stars {\n  display: flex;\n  gap: 1px;\n  margin: -5px 0;\n}\n\n.rating-text {\n  font-size: 1em;\n  margin: 3px 0 2px;\n  align-self: center;\n}\n\n@media (max-width: 768px) {\n  .rating-text {\n    font-size: 0.85em;\n    margin: -5px 0;\n  }\n\n  .stars svg {\n    width: 15px;\n    height: 15px;\n    margin: -5px 0;\n  }\n}\n</style>"
+          }
+        },
+        "liquid_RRCgTd": {
+          "type": "liquid",
+          "settings": {
+            "liquid": "<div class=\"product-info__block-item\" data-block-id=\"liquid_jnATdX\" data-block-type=\"liquid\"><div class=\"product-info__liquid\">\n              <style>\n  .blink {\n    animation: blink-animation 1.5s steps(5, start) infinite;\n    color: red;\n    display: inline-block; /* Display as inline-block */\n    vertical-align: middle; /* Align vertically to middle */\n    font-size: 10px; /* Set font size */\n  }\n\n  @keyframes blink-animation {\n    to {\n      visibility: hidden;\n    }\n  }\n\n  .red-div {\n    background-color: #ffcccc;\n    padding: 2px 10px; /* 6px vertical, 10px horizontal */\n    border-radius: 8px; /* Rounded corners */\n    display: inline-block; /* Display as inline-block */\n    text-align: center; /* Center align the content */\n    margin: 0 auto; /* Horizontally center the red-div */\n  }\n\n  .text {\n    display: inline-block; /* Display as inline-block */\n    vertical-align: middle; /* Align vertically to middle */\n    margin-left: 10px; /* Add some space between the dot and the text */\n    color: #AD0000; /* Text color */\n    font-weight: 500; /* Medium font weight */\n    font-size: 12px; /* Set font size */\n    text-align: justify; /* Justify the text to the center */\n  }\n</style>\n\n<div class=\"red-div\">\n  <div class=\"blink\">●</div>\n  <div class=\"text\">Only 4 shavers left in stock</div>\n</div>\n            </div></div>"
+          }
+        },
+        "separator_X6ReUH": {
+          "type": "separator",
+          "settings": {}
+        },
+        "price_nDhBxz": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "text_qxWVME": {
+          "type": "text",
+          "settings": {
+            "text": "<p>- Removes hair pain-free at the root</p><p>- Helps <strong>prevent</strong> ingrown hairs and irritation</p><p>- <strong>Smooths</strong> and <strong>softens</strong> skin (use the glove before each shave)</p><p>Treat your skin well, <strong>shop now</strong></p>"
+          }
+        },
+        "image_wJjyiE": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_5_juin_2025_21_03_23.png",
+            "alignment": "center",
+            "max_width": 500
+          }
+        },
+        "gsc_countdown_timer_countdown_L9bdb7": {
+          "type": "shopify://apps/gsc-countdown-timer/blocks/countdown/58dc5b1b-43d2-4209-b1f3-52aff31643ed",
+          "settings": {
+            "widget_id": "GSC-SMALL-CluRLkQRuspM"
+          }
+        },
+        "buy_buttons_aqmFWz": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": false,
+            "show_gift_card_recipient": true,
+            "atc_button_background": "#47b700",
+            "atc_button_text_color": "",
+            "payment_button_background": "",
+            "payment_button_text_color": ""
+          }
+        },
+        "liquid_4iWCJ3": {
+          "type": "liquid",
+          "settings": {
+            "liquid": "<style>\n.icon-list-custom {\n    display: flex;\n    flex-wrap: wrap;\n    list-style: none;\n    justify-content: center;\n    margin: 0;\n    gap: 8px;\n    padding: 0;\n    margin-top: -0.5rem;\n    margin-bottom: -0.5rem;\n}\n</style>\n\n<ul class=\"icon-list-custom\" role=\"list\">\n    {% assign enabled_payment_types = 'visa,master, american_express,shopify_pay, paypal,apple_pay' | remove: ' ' | split: ',' %}\n    {% for type in enabled_payment_types %}\n        <li>{{ type | payment_type_svg_tag: class: 'icon-svg' }}</li>\n    {%- endfor -%}\n</ul>"
+          }
+        },
+        "liquid_3RzkHk": {
+          "type": "liquid",
+          "disabled": true,
+          "settings": {
+            "liquid": "<div id=\"delivery-message\"\n     style=\"display: block; text-align: center; margin-top: -20px !important; font-size: 13px;\"\n     bis_skin_checked=\"1\">\n  ✔ 30-day money-back guarantee\n</div>"
+          }
+        },
+        "liquid_L7Lx37": {
+          "type": "liquid",
+          "disabled": true,
+          "settings": {
+            "liquid": "<div class=\"product-form__custom-liquid\"><div style=\"background-color: #ffeeee; border: 1px solid #FEC6C5; padding: 10px; margin-top: 0px; border-radius: 8px; text-align: center;\">\n    <h3 style=\"font-size: 16px; color: #B81D24; margin-bottom: 8px;\">\n        Limited Stock – Spring Sale !\n    </h3>\n    <p style=\"font-size: 13px; color: #444; line-height: 1.4; margin: 0;\">\n        Don't miss out! These are our largest discounts of the year, and supplies are running low. Once this stock is gone, it may take time to restock. Secure yours now while they last!\n\n    </p>\n</div></div>"
+          }
+        },
+        "liquid_j7pCUx": {
+          "type": "liquid",
+          "settings": {
+            "liquid": "<div class=\"features-wrapper\">\n  <div class=\"features-container\">\n    <div class=\"feature-item\">\n      <div class=\"icon-wrapper\">\n        <img src=\"https://cdn.shopify.com/s/files/1/0891/4871/9429/files/NOUVEAU-SHIPPING1.svg?v=1744585896\" alt=\"Free Delivery Icon\">\n      </div>\n      <div class=\"text-wrapper\">\n        <p class=\"feature-title\">Free delivery on all orders</p>\n        <p class=\"feature-subtitle\">Estimated within 5–7 days</p>\n      </div>\n    </div>\n\n    <div class=\"feature-item\">\n      <div class=\"icon-wrapper\">\n        <img src=\"https://cdn.shopify.com/s/files/1/0891/4871/9429/files/NOUVEAU-check-shield.svg?v=1744586491\" alt=\"Warranty Icon\">\n      </div>\n      <div class=\"text-wrapper\">\n        <p class=\"feature-title\">Secure payment</p>\n        <p class=\"feature-subtitle\">via SSL and 3D Secure</p>\n      </div>\n    </div>\n\n    <div class=\"feature-item\">\n      <div class=\"icon-wrapper\">\n        <img src=\"https://cdn.shopify.com/s/files/1/0891/4871/9429/files/NOUVEAU-RETOUR.svg?v=1744585755\" alt=\"Worry-Free Trial Icon\">\n      </div>\n      <div class=\"text-wrapper\">\n        <p class=\"feature-title\">Hassle-free returns</p>\n        <p class=\"feature-subtitle\">30-day trial, no strings attached</p>\n      </div>\n    </div>\n\n    <div class=\"feature-item\">\n      <div class=\"icon-wrapper\">\n        <img src=\"https://cdn.shopify.com/s/files/1/0899/5294/4456/files/b89c53f05b92081a64d50ff233ae7842.png?v=1749317846\" alt=\"After-Sale Service Icon\">\n      </div>\n      <div class=\"text-wrapper\">\n        <p class=\"feature-title\">UK-based customer service</p>\n        <p class=\"feature-subtitle\">Available seven days a week</p>\n      </div>\n    </div>\n  </div>\n</div>\n\n<style>\n  .features-wrapper {\n    display: flex;\n    justify-content: center;\n  }\n\n  .features-container {\n    display: flex;\n    flex-wrap: wrap;\n    gap: 20px;\n    max-width: 600px; /* limite la largeur max */\n  }\n\n  .feature-item {\n    width: calc(50% - 10px);\n    display: flex;\n    align-items: center;\n    gap: 10px;\n  }\n\n  .icon-wrapper {\n    width: 40px;\n    height: 40px;\n    background-color: #F5F7F8;\n    border-radius: 50%;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    flex-shrink: 0;\n  }\n\n  .icon-wrapper img {\n    width: 22px;\n    height: 22px;\n    display: block;\n  }\n\n  .text-wrapper {\n    display: flex;\n    flex-direction: column;\n  }\n\n  .feature-title {\n    font-weight: 700;\n    color: #242424;\n    margin: 0;\n    font-size: 14px;\n  }\n\n  .feature-subtitle {\n    font-weight: 400;\n    color: #424242;\n    margin: 0;\n    font-size: 12px;\n  }\n\n  @media (max-width: 480px) {\n    .feature-item {\n      width: calc(50% - 10px);\n    }\n\n    .feature-title {\n      font-size: 12px;\n    }\n\n    .feature-subtitle {\n      font-size: 10px;\n    }\n\n    .icon-wrapper {\n      width: 36px;\n      height: 36px;\n    }\n\n    .icon-wrapper img {\n      width: 20px;\n      height: 20px;\n    }\n  }\n</style>"
+          }
+        },
+        "collapsible_text_Peg34C": {
+          "type": "collapsible_text",
+          "settings": {
+            "icon": "none",
+            "icon_width": 20,
+            "title": "What is LUNIA?",
+            "content": "<p>Discover <strong>Lunia</strong>, the 2-in-1 shaver that revolutionises your beauty routine.</p><p>With its dual-head design, it combines precision and gentleness for silky-smooth skin on the go.</p><p><strong>Say goodbye to painful waxing, expensive laser treatments</strong> and disposable blades that irritate—Lunia delivers all the comfort without the usual suffering.</p><p>Waterproof and USB-C rechargeable, it works just as well on dry or wet skin. Perfect for sensitive skin, it soothes irritation, banishes ingrown hairs and prevents nicks. </p><p>Forget the fuss and say hello to a quick, convenient, pain-free solution for soft, impeccable skin every day!</p>",
+            "page": ""
+          }
+        },
+        "collapsible_text_W8xGjJ": {
+          "type": "collapsible_text",
+          "settings": {
+            "icon": "none",
+            "icon_width": 20,
+            "title": "What’s included in the LUNIA pack?",
+            "content": "<p>Everything you need for a seamless experience:  </p><ul><li>Body trimming attachment – Quickly removes hair from larger areas. </li><li>Precision attachment – Ideal for delicate areas and a flawless finish</li><li>Attachment comb  </li><li>Charging cable  </li><li>Cleaning brush  </li><li> User manual  </li><li> Plus a complimentary exfoliating glove!  </li></ul><p>A simple, precise solution for perfectly groomed skin, from head to toe.<br/></p>",
+            "page": ""
+          }
+        },
+        "collapsible_text_RerheQ": {
+          "type": "collapsible_text",
+          "settings": {
+            "icon": "none",
+            "icon_width": 20,
+            "title": "Delivery & Returns",
+            "content": "<p><strong>Regions served</strong>: UK, United States, Canada, Australia and New Zealand only.</p><p><strong>Standard delivery</strong>: 5–7 working days (excluding weekends and UK bank holidays).</p><p><strong>Order tracking</strong>:  <br/>• Track your order on our website.  <br/>• Need your tracking number? Simply email us or complete our contact form, and we’ll be in touch promptly.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_text_7bMTqx": {
+          "type": "collapsible_text",
+          "settings": {
+            "icon": "none",
+            "icon_width": 20,
+            "title": "Secure payment",
+            "content": "<p><strong>We accept</strong>: Visa, MasterCard, American Express, PayPal and Apple Pay.</p><p>All transactions are protected by end-to-end SSL encryption and undergo rigorous fraud prevention checks.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_text_xUmMU9": {
+          "type": "collapsible_text",
+          "settings": {
+            "icon": "none",
+            "icon_width": 20,
+            "title": "30-day money-back guarantee",
+            "content": "<p><strong>30-day “Satisfaction guaranteed or your money back”</strong></p><p>If you’re not completely happy with your purchase, you may request a full refund within 30 days.</p><p><strong>Free replacement for manufacturing defects</strong></p><p>If the product is faulty, we’ll replace it at no extra cost.</p><p><strong>Dedicated support</strong></p><p>For any questions or issues, our customer service team is at your disposal by email or via our contact form.</p><p><strong>Returns</strong></p><p><strong>Return window:</strong>30 days from receipt<br/>You may return the product within 30 days, provided it’s in its original condition.</p><p><strong>Easy process</strong></p><p>Contact us by email or through our contact form, and we’ll guide you step by step.</p><p><strong>Packaging & condition</strong></p><p>The item must be in its original condition and, if possible, in its original packaging.</p><p><strong>Return shipping costs</strong></p><p>If the return is due to a defect or our error, we’ll cover the return postage. Otherwise, the customer may be responsible (see our Returns Policy).</p>",
+            "page": ""
+          }
+        },
+        "liquid_DHzzY3": {
+          "type": "liquid",
+          "settings": {
+            "liquid": "<div class=\"video-carousel-container\">\n  <h2 class=\"carousel-heading\">Your feedback matters to us ❤️ </h2>\n  <div class=\"video-carousel\">\n<div class=\"video-item\">\n      <div class=\"video-thumbnail\">\n        <div class=\"gradient-overlay\"></div>\n        <video class=\"carousel-video\" preload=\"metadata\" playsinline>\n          <source src=\"\" type=\"video/quicktime\">\n          <source src=\"https://cdn.shopify.com/videos/c/o/v/0ea4091c2041419d81dcfcc5e1cc998c.mp4\" type=\"video/mp4\">\n          Your browser does not support the video tag.\n        </video>\n        <button type=\"button\" class=\"play-button\" aria-label=\"Play video\">\n          <svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\">\n            <circle cx=\"12\" cy=\"12\" r=\"12\" fill=\"#FEC6C5\"/>\n            <polygon points=\"10,8 16,12 10,16\" fill=\"#1D201D\"/>\n          </svg>\n        </button>\n      </div>\n    </div>\n<div class=\"video-item\">\n      <div class=\"video-thumbnail\">\n        <div class=\"gradient-overlay\"></div>\n        <video class=\"carousel-video\" preload=\"metadata\" playsinline>\n          <source src=\"\">\n          <source src=\"https://cdn.shopify.com/videos/c/o/v/c022926cca0f47c995f443c6f0ec3077.mp4\">\n          Your browser does not support the video tag.\n        </video>\n        <button type=\"button\" class=\"play-button\" aria-label=\"Play video\">\n          <svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\">\n            <circle cx=\"12\" cy=\"12\" r=\"12\" fill=\"#FEC6C5\"/>\n            <polygon points=\"10,8 16,12 10,16\" fill=\"#1D201D\"/>\n          </svg>\n        </button>\n      </div>\n    </div>\n\n\n    <div class=\"video-item\">\n      <div class=\"video-thumbnail\">\n        <div class=\"gradient-overlay\"></div>\n        <video class=\"carousel-video\" preload=\"metadata\" playsinline>\n          <source src=\"\">\n          <source src=\"https://cdn.shopify.com/videos/c/o/v/e7e498ae40b94b09aa527893474c11ac.mp4\">\n          Your browser does not support the video tag.\n        </video>\n        <button type=\"button\" class=\"play-button\" aria-label=\"Play video\">\n          <svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\">\n            <circle cx=\"12\" cy=\"12\" r=\"12\" fill=\"#FEC6C5\"/>\n            <polygon points=\"10,8 16,12 10,16\" fill=\"#1D201D\"/>\n          </svg>\n        </button>\n      </div>\n    </div>\n\n\n       \n\n\n    <div class=\"video-item\">\n      <div class=\"video-thumbnail\">\n        <div class=\"gradient-overlay\"></div>\n        <video class=\"carousel-video\" preload=\"metadata\" playsinline>\n          <source src=\"\" type=\"video/quicktime\">\n          <source src=\"https://cdn.shopify.com/videos/c/o/v/be00b39ba6034b088b201f918110b373.mp4\" type=\"video/mp4\">\n          Your browser does not support the video tag.\n        </video>\n        <button type=\"button\" class=\"play-button\" aria-label=\"Play video\">\n          <svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\">\n            <circle cx=\"12\" cy=\"12\" r=\"12\" fill=\"#FEC6C5\"/>\n            <polygon points=\"10,8 16,12 10,16\" fill=\"#1D201D\"/>\n          </svg>\n        </button>\n      </div>\n    </div>    \n\n    <div class=\"video-item\">\n      <div class=\"video-thumbnail\">\n        <div class=\"gradient-overlay\"></div>\n        <video class=\"carousel-video\" preload=\"metadata\" playsinline>\n          <source src=\"\" type=\"video/quicktime\">\n          <source src=\"https://cdn.shopify.com/videos/c/o/v/b60c6875d6c94e428c9c9cb2bf3e585c.mp4\" type=\"video/mp4\">\n          Your browser does not support the video tag.\n        </video>\n        <button type=\"button\" class=\"play-button\" aria-label=\"Play video\">\n          <svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\">\n            <circle cx=\"12\" cy=\"12\" r=\"12\" fill=\"#FEC6C5\"/>\n            <polygon points=\"10,8 16,12 10,16\" fill=\"#1D201D\"/>\n          </svg>\n        </button>\n      </div>\n    </div>\n  </div>\n</div>\n\n<style>\n  .video-carousel-container {\n    margin: 20px 0;\n    max-width: 600px;\n    letter-spacing: -0.3px;\n    text-align: center;\n  }\n\n  .carousel-heading {\n    font-size: 18px;\n    margin-bottom: 16px;\n    font-weight: 500;\n    letter-spacing: -0.3px;\n    text-align: center;\n  }\n\n  .video-carousel {\n    display: flex;\n    gap: 10px;\n    overflow-x: auto;\n    padding-bottom: 8px;\n    scrollbar-width: thin;\n    scrollbar-color: #C4C4C4 transparent;\n  }\n\n  .video-carousel::-webkit-scrollbar {\n    height: 4px;\n  }\n\n  .video-carousel::-webkit-scrollbar-track {\n    background: transparent;\n    border-radius: 3px;\n  }\n\n  .video-carousel::-webkit-scrollbar-thumb {\n    background: #C4C4C4;\n    border-radius: 2px;\n  }\n\n  .video-carousel::-webkit-scrollbar-thumb:hover {\n    background: #aaaaaa;\n  }\n\n  .video-item {\n    flex: 0 0 auto;\n    width: 132px;\n    position: relative;\n  }\n\n  .video-thumbnail {\n    position: relative;\n    border-radius: 6px;\n    overflow: hidden;\n    height: 235px;\n  }\n\n  .gradient-overlay {\n    position: absolute;\n    top: 0;\n    left: 0;\n    width: 100%;\n    height: 70px;\n    background: linear-gradient(to bottom, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0) 100%);\n    z-index: 2;\n    pointer-events: none;\n  }\n\n  .carousel-video {\n    width: 100%;\n    height: 100%;\n    display: block;\n    object-fit: cover;\n    background-color: #f0f0f0;\n  }\n\n  .play-button {\n    position: absolute;\n    bottom: 9px;\n    left: 9px;\n    z-index: 3;\n    background: none;\n    border: none;\n    padding: 0;\n    cursor: pointer;\n    transition: transform 0.1s ease;\n  }\n\n  .play-button:hover {\n    transform: scale(1.1);\n  }\n\n  .play-button:active {\n    transform: scale(0.95);\n  }\n\n  .play-button svg {\n    width: 24px;\n    height: 24px;\n    display: block;\n  }\n\n  @media screen and (max-width: 768px) {\n    .play-button svg {\n      width: 32px;\n      height: 32px;\n    }\n\n    .play-button {\n      bottom: 12px;\n      left: 12px;\n    }\n  }\n</style>\n\n<script>\n  document.addEventListener('DOMContentLoaded', function() {\n    const videoStates = new Map();\n\n    document.querySelectorAll('.carousel-video').forEach(video => {\n      video.addEventListener('loadeddata', function() {\n        if (video.currentTime === 0) {\n          video.currentTime = 0.1;\n        }\n      });\n\n      if (video.readyState === 0) {\n        video.load();\n      }\n    });\n\n    document.querySelectorAll('.video-item').forEach((item, index) => {\n      const video = item.querySelector('.carousel-video');\n      const playButton = item.querySelector('.play-button');\n      const thumbnail = item.querySelector('.video-thumbnail');\n\n      videoStates.set(video, { isPlaying: false, isProcessing: false });\n\n      function togglePlay(e) {\n        if (e) {\n          e.preventDefault();\n          e.stopPropagation();\n        }\n\n        const state = videoStates.get(video);\n\n        if (state.isProcessing) return;\n\n        state.isProcessing = true;\n\n        if (!state.isPlaying) {\n          document.querySelectorAll('.carousel-video').forEach(v => {\n            if (v !== video) {\n              const otherState = videoStates.get(v);\n              if (otherState && otherState.isPlaying) {\n                v.pause();\n                v.closest('.video-item').querySelector('.play-button').style.display = 'block';\n                otherState.isPlaying = false;\n              }\n            }\n          });\n\n          video.setAttribute('playsinline', '');\n\n          video.play().then(() => {\n            playButton.style.display = 'none';\n            state.isPlaying = true;\n          }).catch(error => {\n            setTimeout(() => {\n              video.play().then(() => {\n                playButton.style.display = 'none';\n                state.isPlaying = true;\n              }).catch(e => {\n                console.error(\"Video play error:\", e);\n              });\n            }, 100);\n          }).finally(() => {\n            state.isProcessing = false;\n          });\n        } else {\n          video.pause();\n          playButton.style.display = 'block';\n          state.isPlaying = false;\n          state.isProcessing = false;\n        }\n      }\n\n      playButton.addEventListener('click', togglePlay);\n\n      thumbnail.addEventListener('click', function(e) {\n        if (!e.target.closest('.play-button')) {\n          togglePlay(e);\n        }\n      });\n\n      video.addEventListener('ended', function() {\n        const state = videoStates.get(video);\n        playButton.style.display = 'block';\n        state.isPlaying = false;\n        video.currentTime = 0;\n      });\n    });\n\n    if (window.innerWidth > 768) {\n      document.addEventListener('mouseup', function(e) {\n      }, true);\n    }\n  });\n</script>"
+          }
+        }
+      },
+      "block_order": [
+        "liquid_aK9Uim",
+        "liquid_JTAzxz",
+        "liquid_RRCgTd",
+        "separator_X6ReUH",
+        "price_nDhBxz",
+        "text_qxWVME",
+        "image_wJjyiE",
+        "gsc_countdown_timer_countdown_L9bdb7",
+        "buy_buttons_aqmFWz",
+        "liquid_4iWCJ3",
+        "liquid_3RzkHk",
+        "liquid_L7Lx37",
+        "liquid_j7pCUx",
+        "collapsible_text_Peg34C",
+        "collapsible_text_W8xGjJ",
+        "collapsible_text_RerheQ",
+        "collapsible_text_7bMTqx",
+        "collapsible_text_xUmMU9",
+        "liquid_DHzzY3"
+      ],
+      "name": "Featured product",
+      "settings": {
+        "full_width": true,
+        "product": "lunia®-razor-free-exfoliating-glove",
+        "desktop_media_width": 55,
+        "desktop_media_layout": "carousel_thumbnails_left",
+        "mobile_media_size": "expanded",
+        "mobile_carousel_control": "thumbnails",
+        "enable_video_autoplay": true,
+        "enable_video_looping": false,
+        "enable_image_zoom": false,
+        "max_image_zoom_level": 3,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "input_background": "rgba(0,0,0,0)",
+        "input_text_color": ""
+      }
+    },
+    "tableau_comparatif_Dxid8r": {
+      "type": "tableau-comparatif",
+      "blocks": {
+        "item_UaTnj6": {
+          "type": "item",
+          "settings": {
+            "row_heading": "Painless & Ultra-Gentle",
+            "first_column": "",
+            "first_column_image": "shopify://shop_images/svg-check-blanc.svg",
+            "second_column": "",
+            "second_column_image": "shopify://shop_images/svg-close-rouge.svg",
+            "third_column": "",
+            "third_column_image": "shopify://shop_images/svg-close-rouge.svg",
+            "four_column": ""
+          }
+        },
+        "item_t8Bzzy": {
+          "type": "item",
+          "settings": {
+            "row_heading": "Anytime, Anywhere",
+            "first_column": "",
+            "first_column_image": "shopify://shop_images/svg-check-blanc.svg",
+            "second_column": "",
+            "second_column_image": "shopify://shop_images/svg-close-rouge.svg",
+            "third_column": "",
+            "third_column_image": "shopify://shop_images/svg-close-rouge.svg",
+            "four_column": ""
+          }
+        },
+        "item_H8MEMj": {
+          "type": "item",
+          "settings": {
+            "row_heading": "Price",
+            "first_column": "£39.90 one-off",
+            "second_column": "From £30 per session",
+            "third_column": "From £90 per session",
+            "four_column": ""
+          }
+        },
+        "item_BRGfFf": {
+          "type": "item",
+          "settings": {
+            "row_heading": "Instant results",
+            "first_column": "",
+            "first_column_image": "shopify://shop_images/svg-check-blanc.svg",
+            "second_column": "",
+            "second_column_image": "shopify://shop_images/svg-check-rose.svg",
+            "third_column": "",
+            "third_column_image": "shopify://shop_images/svg-check-rose.svg",
+            "four_column": ""
+          }
+        },
+        "item_LG646U": {
+          "type": "item",
+          "settings": {
+            "row_heading": "Ideal for sensitive skin",
+            "first_column": "",
+            "first_column_image": "shopify://shop_images/svg-check-blanc.svg",
+            "second_column": "",
+            "second_column_image": "shopify://shop_images/svg-close-rouge.svg",
+            "third_column": "",
+            "third_column_image": "shopify://shop_images/svg-close-rouge.svg",
+            "four_column": ""
+          }
+        },
+        "item_bdxWUW": {
+          "type": "item",
+          "settings": {
+            "row_heading": "Satisfaction Guaranteed or Your Money Back",
+            "first_column": "",
+            "first_column_image": "shopify://shop_images/svg-check-blanc.svg",
+            "second_column": "",
+            "second_column_image": "shopify://shop_images/svg-close-rouge.svg",
+            "third_column": "",
+            "third_column_image": "shopify://shop_images/svg-close-rouge.svg",
+            "four_column": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_UaTnj6",
+        "item_t8Bzzy",
+        "item_H8MEMj",
+        "item_BRGfFf",
+        "item_LG646U",
+        "item_bdxWUW"
+      ],
+      "name": "SS - Comparison Table #4",
+      "settings": {
+        "heading": "<h3><strong>The Lunia Difference</strong></h3><p><strong>Lunia vs Waxing vs Laser</strong></p><p></p>",
+        "heading_custom": false,
+        "heading_font": "assistant_n4",
+        "heading_size": 54,
+        "heading_size_mobile": 26,
+        "heading_height": 130,
+        "heading_align": "center",
+        "heading_align_mobile": "center",
+        "table_width": 80,
+        "table_columns": 3,
+        "table_align": "center",
+        "table_mt": 44,
+        "table_column_active": "1",
+        "table_column_active_radius": 16,
+        "table_column_active_border_thickness": 2,
+        "table_heading_image_size": 66,
+        "table_heading_image_size_mobile": 52,
+        "first_heading": "LUNIA",
+        "first_heading_image": "shopify://shop_images/Group_138.png",
+        "second_heading": "Waxing",
+        "second_heading_image": "shopify://shop_images/cire.png",
+        "third_heading": "Laser",
+        "third_heading_image": "shopify://shop_images/laser.png",
+        "four_heading": "",
+        "table_heading_custom": false,
+        "table_heading_font": "assistant_n4",
+        "table_heading_size": 16,
+        "table_heading_size_mobile": 10,
+        "table_heading_height": 100,
+        "table_heading_align": "center",
+        "table_heading_padding_horizontal": 12,
+        "table_heading_padding_horizontal_mobile": 4,
+        "table_heading_padding_vertical": 10,
+        "table_heading_padding_vertical_mobile": 10,
+        "table_row_padding_horizontal": 16,
+        "table_row_padding_horizontal_mobile": 10,
+        "table_row_padding_vertical": 16,
+        "table_row_padding_vertical_mobile": 10,
+        "table_row_border_thickness": 1,
+        "table_row_heading_image_size": 66,
+        "table_row_heading_image_size_mobile": 42,
+        "table_row_heading_width_mobile": 34,
+        "table_row_heading_custom": false,
+        "table_row_heading_font": "assistant_n4",
+        "table_row_heading_size": 22,
+        "table_row_heading_size_mobile": 14,
+        "table_row_heading_height": 130,
+        "table_row_heading_align": "left",
+        "table_row_text_custom": false,
+        "table_row_text_font": "assistant_n4",
+        "table_row_text_size": 20,
+        "table_row_text_size_mobile": 15,
+        "table_row_text_height": 130,
+        "table_row_text_align": "center",
+        "table_row_image_size": 52,
+        "table_row_image_size_mobile": 24,
+        "buttons_mt": 44,
+        "buttons_gap": 16,
+        "button": "",
+        "button_url": "",
+        "button_custom": false,
+        "button_font": "josefin_sans_n4",
+        "button_size": 22,
+        "button_size_mobile": 18,
+        "button_height": 100,
+        "button_padding_vertical": 20,
+        "button_padding_horizontal": 40,
+        "button_radius": 6,
+        "button_border_thickness": 2,
+        "second_button": "",
+        "second_button_url": "",
+        "second_button_custom": false,
+        "second_button_font": "josefin_sans_n4",
+        "second_button_size": 22,
+        "second_button_size_mobile": 18,
+        "second_button_height": 100,
+        "second_button_padding_vertical": 20,
+        "second_button_padding_horizontal": 40,
+        "second_button_radius": 6,
+        "second_button_border_thickness": 2,
+        "table_heading_color": "#1d201d",
+        "table_heading_active_color": "#ffffff",
+        "table_heading_bg_active_color": "#fec6c5",
+        "table_column_active_bg_color": "#fec6c5",
+        "table_column_active_border_color": "#fec6c5",
+        "table_row_border_color": "#d3cabc",
+        "table_row_heading_color": "#1d201d",
+        "table_row_text_color": "#1d201d",
+        "table_row_active_text_color": "#1d201d",
+        "button_color": "#a8252e",
+        "button_hover_color": "#ffffff",
+        "button_bg_color": "",
+        "button_bg_hover_color": "#a8252e",
+        "button_border_color": "#a8252e",
+        "button_border_hover_color": "#a8252e",
+        "second_button_color": "#ffffff",
+        "second_button_hover_color": "#ffffff",
+        "second_button_bg_color": "#a8252e",
+        "second_button_bg_hover_color": "#791119",
+        "second_button_border_color": "#a8252e",
+        "second_button_border_hover_color": "#791119",
+        "heading_color": "#1d201d",
+        "background_color": "#ffffff",
+        "background_gradient": "",
+        "border_color": "#000000",
+        "margin_top": 0,
+        "margin_bottom": 48,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_horizontal": 5,
+        "padding_horizontal_mobile": 1.5,
+        "full_width": false,
+        "content_width": 120,
+        "border_thickness": 0,
+        "lazy": true
+      }
+    },
+    "faq": {
+      "type": "faq",
+      "blocks": {
+        "166442457738b23caf-0": {
+          "type": "item",
+          "settings": {
+            "title": "Is Lunia suitable for sensitive skin?",
+            "content": "<p>Yes. Lunia is engineered to be gentle on even the most sensitive areas—bikini line, underarms and face alike.</p>"
+          }
+        },
+        "166442457738b23caf-1": {
+          "type": "item",
+          "settings": {
+            "title": "Is it painful to use?",
+            "content": "<p>No, it’s virtually painless. Lunia removes hair without tugging or scraping.</p>"
+          }
+        },
+        "166442457738b23caf-2": {
+          "type": "item",
+          "settings": {
+            "title": "Can I use Lunia on all parts of my body?",
+            "content": "<p>Absolutely. It’s perfect for legs, underarms, bikini line, and even delicate facial areas.</p>"
+          }
+        },
+        "item_DfBwGz": {
+          "type": "item",
+          "settings": {
+            "title": "Is there a risk of cuts or ingrown hairs?",
+            "content": "<p>Thanks to its innovative design, Lunia removes hair without direct contact with the skin, minimising the risk of cuts or ingrown hairs.</p>"
+          }
+        },
+        "item_aLaBLE": {
+          "type": "item",
+          "settings": {
+            "title": "Does Lunia work in the shower?",
+            "content": "<p>Yes—Lunia is fully waterproof and ideal for wet or dry use.</p>"
+          }
+        },
+        "item_awhbnA": {
+          "type": "item",
+          "settings": {
+            "title": "How do I clean Lunia after use?",
+            "content": "<p>After each use, rinse the heads under water. A small brush is included for more precise cleaning.</p>"
+          }
+        },
+        "item_UQWRjq": {
+          "type": "item",
+          "settings": {
+            "title": "Can I take Lunia with me when I travel?",
+            "content": "<p>Absolutely! Lunia easily slips into your suitcase… and we promise it won’t take up all the space in your toiletry bag!</p>"
+          }
+        },
+        "item_6nqfBQ": {
+          "type": "item",
+          "settings": {
+            "title": "How long does USB-C recharging take?",
+            "content": "<p>A full charge takes around 30–45 minutes thanks to fast-charge technology.</p>"
+          }
+        },
+        "item_7XMM7L": {
+          "type": "item",
+          "settings": {
+            "title": "What if I’m not happy with my purchase?",
+            "content": "<p>We offer a 30-day no-quibble returns policy—simply get in touch, and we’ll arrange a full refund.<br/></p>"
+          }
+        }
+      },
+      "block_order": [
+        "166442457738b23caf-0",
+        "166442457738b23caf-1",
+        "166442457738b23caf-2",
+        "item_DfBwGz",
+        "item_aLaBLE",
+        "item_awhbnA",
+        "item_UQWRjq",
+        "item_6nqfBQ",
+        "item_7XMM7L"
+      ],
+      "settings": {
+        "full_width": false,
+        "subheading": "",
+        "title": "Frequently Asked Questions",
+        "content": "",
+        "team_avatar_width": 160,
+        "support_hours": "",
+        "answer_time": "",
+        "button_text": "",
+        "button_url": "",
+        "text_position": "center",
+        "background": "#ffffff",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "button_background": "",
+        "button_text_color": "",
+        "accordion_background": "#fec6c5",
+        "accordion_text_color": ""
+      }
+    },
+    "testimonial_footer_eGDbaY": {
+      "type": "testimonial-footer",
+      "blocks": {
+        "image_ezjPad": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/sil2.webp"
+          }
+        },
+        "image_iJbRiV": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/App5.webp"
+          }
+        },
+        "image_6VQD8G": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/sil8.webp"
+          }
+        },
+        "image_XmiEeY": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/App7.webp"
+          }
+        },
+        "image_mNBWWM": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/1.webp"
+          }
+        },
+        "image_gtTLGt": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/App9.webp"
+          }
+        },
+        "image_cxW9wY": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/App3.webp"
+          }
+        },
+        "image_TJLVxc": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/App8.webp"
+          }
+        },
+        "image_fMy9nY": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/5.webp"
+          }
+        },
+        "image_BNYrK3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/sil3.webp"
+          }
+        },
+        "image_bcXgJD": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/sil6.webp"
+          }
+        },
+        "image_PkXfm6": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/App11.webp"
+          }
+        },
+        "image_rXmzWN": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/App12.webp"
+          }
+        },
+        "image_DgE6Aw": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/App6.webp"
+          }
+        },
+        "image_6XWfdc": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/lisse4.jpg"
+          }
+        },
+        "image_nga38Y": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/liss3.webp"
+          }
+        },
+        "testimonial_HPepgk": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "text": "I have sensitive skin and finally a shaver that doesn’t irritate me – I actually enjoyed shaving, I  recommend it.",
+            "author": "Julie M.",
+            "verified": "VERIFIED BUYER"
+          }
+        },
+        "testimonial_fwjjW6": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 4.5,
+            "text": "I’m impressed! This shaver has completely changed the way I shave. And a huge thanks to Lina. Her advice was spot on and made all the difference!",
+            "author": "Ava A.",
+            "verified": "VERIFIED BUYER"
+          }
+        },
+        "testimonial_PBqmYB": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "text": "I can shave my legs in literally 3 minutes before work. It fits perfectly into my morning routine",
+            "author": "Anna V.",
+            "verified": "VERIFIED BUYER"
+          }
+        },
+        "testimonial_Q9qrMt": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "text": "I’ve never landed such a great deal before—it was on sale, but that still counts!",
+            "author": "Chloe K.",
+            "verified": "VERIFIED BUYER"
+          }
+        },
+        "testimonial_T9nrr6": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "text": "My hair is thick and coarse, but it manages to remove it all pain-free.",
+            "author": "Florence S.",
+            "verified": "VERIFIED BUYER"
+          }
+        },
+        "testimonial_4rL6rr": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "text": "The USB charger is a lifesaver  I needed one for my iPhone, haha but it’s a very good razor, I don’t suffer anymore after using it.",
+            "author": "Lina P.",
+            "verified": "VERIFIED BUYER"
+          }
+        },
+        "testimonial_bUxFp7": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "text": "It has become an essential part of my beauty routine, especially in the morning.",
+            "author": "Stephanie A.",
+            "verified": "VERIFIED BUYER"
+          }
+        },
+        "testimonial_GVyCJm": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "text": "I thought the dual-sided head was just a gimmick, but it’s extremely effective.",
+            "author": "Chloe S",
+            "verified": "VERIFIED BUYER"
+          }
+        },
+        "testimonial_CyQQ7a": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 4.5,
+            "text": "I 100% recommend it GO FOR IT GIRLS!!",
+            "author": "Mia V",
+            "verified": "VERIFIED BUYER"
+          }
+        },
+        "testimonial_dXkynV": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "text": "My legs feel so smooth what is this magic?",
+            "author": "Alice M",
+            "verified": "VERIFIED BUYER"
+          }
+        },
+        "testimonial_U4bQbz": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 4.5,
+            "text": "Even without foam, the glide is completely comfortable, with no redness.",
+            "author": "Isabella",
+            "verified": "VERIFIED BUYER"
+          }
+        },
+        "testimonial_XwaGpY": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "text": "Well received—thanks for the little cleaning brush; it’s really handy.",
+            "author": "Grace A.",
+            "verified": "VERIFIED BUYER"
+          }
+        },
+        "testimonial_RBreLq": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "text": "It’s a far cry from the old Tesco’s razors, my skin feels so smooth, it’s amazing.",
+            "author": "Stephanie P",
+            "verified": "VERIFIED BUYER"
+          }
+        },
+        "testimonial_kx9YkA": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 4.5,
+            "text": "It was a gift to myself, and I think it was well worth it.",
+            "author": "Chloe P.",
+            "verified": "VERIFIED BUYER"
+          }
+        },
+        "testimonial_CeajXn": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 4.5,
+            "text": "My legs stay smooth for days. it’s better than anything I’ve tried before.",
+            "author": "Lily",
+            "verified": "VERIFIED BUYER"
+          }
+        },
+        "testimonial_p9iJk8": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 4.5,
+            "text": "It’s an incredible time-saver; I can shave in no time at all.",
+            "author": "Ella V.",
+            "verified": "VERIFIED BUYER"
+          }
+        },
+        "testimonial_VdXVAW": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "text": "First time I’ve shaved my bikini area without pain. I want to say FINALLY!",
+            "author": "Anissa S.",
+            "verified": "VERIFIED BUYER"
+          }
+        }
+      },
+      "block_order": [
+        "image_ezjPad",
+        "image_iJbRiV",
+        "image_6VQD8G",
+        "image_XmiEeY",
+        "image_mNBWWM",
+        "image_gtTLGt",
+        "image_cxW9wY",
+        "image_TJLVxc",
+        "image_fMy9nY",
+        "image_BNYrK3",
+        "image_bcXgJD",
+        "image_PkXfm6",
+        "image_rXmzWN",
+        "image_DgE6Aw",
+        "image_6XWfdc",
+        "image_nga38Y",
+        "testimonial_HPepgk",
+        "testimonial_fwjjW6",
+        "testimonial_PBqmYB",
+        "testimonial_Q9qrMt",
+        "testimonial_T9nrr6",
+        "testimonial_4rL6rr",
+        "testimonial_bUxFp7",
+        "testimonial_GVyCJm",
+        "testimonial_CyQQ7a",
+        "testimonial_dXkynV",
+        "testimonial_U4bQbz",
+        "testimonial_XwaGpY",
+        "testimonial_RBreLq",
+        "testimonial_kx9YkA",
+        "testimonial_CeajXn",
+        "testimonial_p9iJk8",
+        "testimonial_VdXVAW"
+      ],
+      "name": "SS - Testimonials #7",
+      "settings": {
+        "hide_images": true,
+        "heading": "<p><strong>Rated 4.6 / 5 from 1,832 reviews</strong></p>",
+        "heading_custom": false,
+        "heading_font": "poppins_n4",
+        "heading_size": 36,
+        "heading_size_mobile": 22,
+        "heading_height": 150,
+        "heading_align": "center",
+        "heading_align_mobile": "center",
+        "layout": "image_testimonial",
+        "layout_mobile": "image_testimonial",
+        "layout_gap": 24,
+        "layout_gap_mobile": 24,
+        "layout_mt": 36,
+        "image_row": "2",
+        "image_row_mobile": "1",
+        "image_gap": 12,
+        "image_gap_mobile": 12,
+        "image_radius": 8,
+        "image_border_thickness": 0,
+        "image_ratio": "square",
+        "image_style_mobile": "slider",
+        "testimonials_style_mobile": "slider",
+        "testimonials_row": "2",
+        "testimonials_row_mobile": "2",
+        "testimonials_gap": 12,
+        "testimonials_gap_mobile": 12,
+        "testimonial_padding_vertical": 12,
+        "testimonial_padding_horizontal": 12,
+        "testimonial_radius": 8,
+        "testimonial_border_thickness": 1,
+        "stars_size": 12,
+        "testimonial_text_custom": false,
+        "testimonial_text_font": "poppins_n4",
+        "testimonial_text_size": 14,
+        "testimonial_text_size_mobile": 12,
+        "testimonial_text_height": 150,
+        "testimonial_text_mt": 8,
+        "testimonial_author_custom": false,
+        "testimonial_author_font": "poppins_n4",
+        "testimonial_author_size": 14,
+        "testimonial_author_size_mobile": 14,
+        "testimonial_author_height": 150,
+        "testimonial_author_mt": 12,
+        "testimonial_verified_custom": false,
+        "testimonial_verified_font": "josefin_sans_n4",
+        "testimonial_verified_size": 10,
+        "testimonial_verified_size_mobile": 10,
+        "testimonial_verified_height": 150,
+        "button": "",
+        "button_url": "",
+        "button_use_icon": true,
+        "button_custom": false,
+        "button_font": "josefin_sans_n4",
+        "button_size": 18,
+        "button_size_mobile": 16,
+        "button_height": 100,
+        "button_align": "center",
+        "button_align_mobile": "center",
+        "button_mt": 24,
+        "button_padding_vertical": 16,
+        "button_padding_horizontal": 50,
+        "button_radius": 12,
+        "button_border_thickness": 0,
+        "heading_color": "#120a0a",
+        "background_color": "#ffffff",
+        "background_gradient": "",
+        "border_color": "#000000",
+        "button_color": "#000000",
+        "button_hover_color": "#ffffff",
+        "button_bg_color": "#fec6c5",
+        "button_bg_hover_color": "#fec6c5",
+        "button_border_color": "#000000",
+        "button_border_hover_color": "#000000",
+        "image_border_color": "#000000",
+        "testimonial_bg_color": "#ffffff",
+        "testimonial_border_color": "#d9d9d9",
+        "stars_color": "#ffb74a",
+        "testimonial_text_color": "#000000",
+        "testimonial_author_color": "#000000",
+        "testimonial_verified_color": "#27ae60",
+        "testimonial_pagination_color": "#1d201d",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 24,
+        "padding_horizontal": 5,
+        "padding_horizontal_mobile": 1.5,
+        "content_width": 140,
+        "border_thickness": 0
+      }
+    },
+    "text_with_icons_jxQ7dK": {
+      "type": "text-with-icons",
+      "blocks": {
+        "item_anFUVr": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-box",
+            "mobile_icon_width": 32,
+            "icon_width": 32,
+            "icon_background_type": "circle",
+            "icon_background": "#fec6c5",
+            "icon_color": "#1d201d",
+            "title": "Free delivery",
+            "content": "<p>Only available in the UK, United States, Canada, Australia and New Zealand.</p>"
+          }
+        },
+        "item_CBUK9f": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-operator",
+            "mobile_icon_width": 32,
+            "icon_width": 32,
+            "icon_background_type": "circle",
+            "icon_background": "#fec6c5",
+            "icon_color": "#1d201d",
+            "title": "Customer service available 7 days a week",
+            "content": "<p>For any enquiries, please write to us via our contact form or by email at <a>contact@shop-lunia.com</a>.</p>"
+          }
+        },
+        "item_nkiTXX": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-customer-support",
+            "mobile_icon_width": 32,
+            "icon_width": 32,
+            "icon_background_type": "circle",
+            "icon_background": "#fec6c5",
+            "icon_color": "#1d201d",
+            "title": "30-day guarantee",
+            "content": "<p>Satisfaction guaranteed or your money back</p>"
+          }
+        },
+        "item_Rpqprb": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-lock",
+            "mobile_icon_width": 32,
+            "icon_width": 32,
+            "icon_background_type": "circle",
+            "icon_background": "#fec6c5",
+            "icon_color": "#1d201d",
+            "title": "Secure payments",
+            "content": "<p>Pay securely via credit card or PayPal.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_anFUVr",
+        "item_CBUK9f",
+        "item_nkiTXX",
+        "item_Rpqprb"
+      ],
+      "settings": {
+        "full_width": true,
+        "stack_on_mobile": false,
+        "title": "",
+        "heading_tag": "h6",
+        "text_alignment": "center",
+        "icon_spacing": "small",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    }
+  },
+  "order": [
+    "image_with_text_overlay_pfMxMw",
+    "logo_list_TBFJtJ",
+    "custom_liquid_Jfe7bc",
+    "image_with_text_overlay_edirNi",
+    "custom_liquid_jpreN9",
+    "multi_column_3HbHNC",
+    "featured_product_Lj6Uca",
+    "tableau_comparatif_Dxid8r",
+    "faq",
+    "testimonial_footer_eGDbaY",
+    "text_with_icons_jxQ7dK"
+  ]
+}
